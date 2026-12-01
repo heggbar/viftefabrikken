@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Viftefabrikken Næringspark</title>
+  <meta name="description" content="Meld interesse for lokaler i Viftefabrikken Næringspark på Bryn. Kontakt Oro Eiendom.">
+  <meta property="og:title" content="Kontakt – Viftefabrikken Næringspark">
+  <link rel="canonical" href="https://www.viftefabrikken.no/kontakt/">
+  <link rel="icon" href="/assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Viftefabrikken Næringspark – til forsiden"><img src="/assets/img/logo.png" alt="Viftefabrikken Næringspark" width="310" height="155"></a>
+      <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false" aria-controls="hovedmeny"><span></span></button>
+      <nav class="nav" id="hovedmeny" aria-label="Hovedmeny">
+        <ul>
+          <li><a href="/beliggenhet/">Beliggenhet</a></li>
+          <li><a href="/om-naeringsparken/">Om Viftefabrikken</a></li>
+          <li><a href="/kontor/">Arealer</a></li>
+          <li><a href="/kontakt/" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+    <section class="section section--sand">
+      <div class="wrap">
+        <span class="eyebrow">Meld interesse</span>
+        <h1>Kontakt oss</h1>
+        <p class="intro" style="margin-bottom:48px">Har du spørsmål om arealer, området eller leie? Ta kontakt direkte, eller fyll inn skjemaet, så tar vi kontakt med deg.</p>
+
+        <div class="contacts contacts--single">
+          <div class="contact-card">
+            <img src="/assets/img/kontakt-alfred-hegnar.jpg" alt="Alfred Hegnar" width="120" height="120">
+            <div>
+              <h3>Alfred Hegnar</h3>
+              <p class="company">Oro Eiendom</p>
+              <a href="tel:+4747636702">476 36 702</a>
+              <a href="mailto:ah@oroeiendom.no">ah@oroeiendom.no</a>
+            </div>
+          </div>
+        </div>
+
+        <h2>Send oss en henvendelse</h2>
+        <!-- Skjemaet bruker Netlify Forms. Innsendinger havner i Netlify-kontoet og kan sendes videre på e-post.
+             Bruker dere en annen vert, bytt action til f.eks. en Formspree-adresse. -->
+        <form class="form" name="kontakt" method="POST" action="/takk/" data-netlify="true" netlify-honeypot="bot-felt">
+          <input type="hidden" name="form-name" value="kontakt">
+          <input type="hidden" name="subject" value="Ny henvendelse fra viftefabrikken.no">
+          <p class="hidden"><label>Ikke fyll ut dette feltet: <input name="bot-felt"></label></p>
+          <div>
+            <label for="navn">Navn *</label>
+            <input type="text" id="navn" name="navn" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="epost">E-post *</label>
+            <input type="email" id="epost" name="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="telefon">Telefon *</label>
+            <input type="tel" id="telefon" name="telefon" autocomplete="tel" required>
+          </div>
+          <div>
+            <label for="bedrift">Bedriftsnavn *</label>
+            <input type="text" id="bedrift" name="bedrift" autocomplete="organization" required>
+          </div>
+          <div>
+            <label for="orgnr">Org.nr.</label>
+            <input type="text" id="orgnr" name="orgnr" inputmode="numeric">
+          </div>
+          <div>
+            <label for="behov">Ønsket areal (kvm)</label>
+            <input type="text" id="behov" name="behov" placeholder="F.eks. 500">
+          </div>
+          <div class="full">
+            <label for="melding">Melding</label>
+            <textarea id="melding" name="melding" placeholder="Fortell gjerne litt om behovet deres"></textarea>
+          </div>
+          <div class="full">
+            <label class="check"><input type="checkbox" name="samtykke" value="ja" required> <span>Jeg ønsker å bli kontaktet, og samtykker til behandling av opplysningene i tråd med <a href="/personvern/">personvernerklæringen</a>. *</span></label>
+          </div>
+          <div class="full"><button class="btn" type="submit">Send</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <a class="logo" href="/"><img src="/assets/img/logo-footer.png" alt="Viftefabrikken Næringspark" width="310" height="110"></a>
+          <address>Ole Deviks vei 10–14<br>0666 Oslo</address>
+        </div>
+        <ul class="links">
+          <li><a href="/beliggenhet/">Beliggenhet</a></li>
+          <li><a href="/om-naeringsparken/">Om Viftefabrikken</a></li>
+          <li><a href="/kontor/">Arealer</a></li>
+          <li><a href="/kontakt/">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="bottom">
+        <span>© <span data-year>2026</span> Viftefabrikken Næringspark · Eies av Oro Eiendom</span>
+        <a href="/personvern/">Personvernerklæring</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Videresender gamle Kvass-adresser til nye sider (Netlify / Cloudflare Pages)
+/showroom-proffhandel   /kontor/#showroom         301
+/fasiliteter-5          /kontor/#fellestjenester  301
+/forbehold              /personvern/              301
+/legal/privacy          /personvern/              301
+/legal/cookie           /personvern/              301
+/residential/*          /kontor/                  301
