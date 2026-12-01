@@ -16,7 +16,7 @@ Statisk nettside (ren HTML/CSS/JS, ingen byggesteg) for Viftefabrikken næringsp
 
 ## Viktig
 - Kontaktskjemaet på `kontakt/` bruker Netlify Forms (`data-netlify="true"`). Ikke fjern disse attributtene.
-- Kontaktperson: Alfred Hegnar. Personvern: Oroeiendom AS (org.nr. 926 109 936).
+- Kontaktperson: Jørgen Haug (jh@oroeiendom.no). Innsendinger fra kontaktskjemaet varsles på e-post via Netlify (Forms → Form notifications), ikke fra repoet. Personvern: Oroeiendom AS (org.nr. 926 109 936).
 - Språk: norsk bokmål.
 - Felles elementer (meny, bunntekst) ligger kopiert i hver HTML-fil – endringer der må gjøres i alle sidene.
 - Repoet er **offentlig** (nødvendig for Netlify gratisplan). Legg aldri passord, nøkler eller personopplysninger utover det som står på nettsiden inn i repoet.
